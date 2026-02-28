@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Story | 루피나</title>
+    <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@100;300;400;500;700&family=Playfair+Display:wght@700&family=Roboto:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #fffcfb; 
+            --muted-rose-main: #d4a3a3;
+            --muted-rose-dark: #b58383;
+            --text-main: #4a3f3f;
+            --white: #ffffff;
+            --font-title: 'Gowun Batang', serif;
+            --font-body: 'Noto Sans KR', sans-serif;
+            --font-english: 'Playfair Display', serif;
+            --font-name: 'Roboto', sans-serif;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: var(--font-body); background-color: var(--bg-color); color: var(--text-main); line-height: 1.8; overflow-x: hidden; }
+
+        nav { position: fixed; top: 0; width: 100%; background: rgba(255, 252, 251, 0.9); backdrop-filter: blur(10px); padding: 20px 10%; z-index: 1000; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.02); }
+        .logo { font-family: var(--font-name); font-size: 1.4rem; font-weight: 700; color: var(--muted-rose-dark); text-decoration: none; letter-spacing: 2px; }
+        .nav-links { display: flex; gap: 30px; }
+        .nav-links a { text-decoration: none; color: var(--text-main); font-size: 0.9rem; font-weight: 500; text-transform: uppercase; letter-spacing: 1px; }
+
+        .sub-hero { padding: 180px 10% 80px; text-align: center; background: #faf6f5; }
+        .sub-hero h1 { font-family: var(--font-english); font-size: 4rem; color: var(--text-main); }
+
+        section { padding: 100px 10%; }
+        .travel-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 40px; }
+        .travel-card { background: var(--white); border-radius: 30px; overflow: hidden; box-shadow: 0 20px 40px rgba(0,0,0,0.03); transition: 0.4s; }
+        .travel-card:hover { transform: translateY(-10px); }
+        .travel-img { width: 100%; height: 280px; overflow: hidden; }
+        .travel-img img { width: 100%; height: 100%; object-fit: cover; transition: 0.8s; }
+        .travel-card:hover .travel-img img { transform: scale(1.1); }
+        .travel-info { padding: 35px; }
+        .travel-date { font-size: 0.8rem; color: var(--muted-rose-main); font-weight: 700; letter-spacing: 2px; display: block; margin-bottom: 10px; }
+
+        footer { padding: 80px 10%; background: #2b2323; color: var(--white); display: flex; justify-content: space-between; align-items: center; }
+        .contact-link { color: var(--white); text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.2); }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">LUPINA</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="life.html">Life</a>
+            <a href="travel.html" style="color: var(--muted-rose-main);">Travel</a>
+        </div>
+    </nav>
+
+    <div class="sub-hero">
+        <h1>Travel Story</h1>
+        <p>새로운 세상을 통해 얻는 영감과 기록들입니다.</p>
+    </div>
+
+    <section id="travel">
+        <div class="travel-grid">
+            <div class="travel-card">
+                <div class="travel-img"><img src="https://images.unsplash.com/photo-1542224566-6e85f2e6772f?auto=format&fit=crop&q=80&w=800" alt="제주도 여행"></div>
+                <div class="travel-info">
+                    <span class="travel-date">AUTUMN 2023</span>
+                    <h3>제주, 푸른 쉼표</h3>
+                    <p>올레길을 걸으며 마주한 에메랄드빛 바다는 지친 일상에 큰 위로가 되었습니다.</p>
+                </div>
+            </div>
+            <div class="travel-card">
+                <div class="travel-img"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&q=80&w=800" alt="교토 여행"></div>
+                <div class="travel-info">
+                    <span class="travel-date">SPRING 2023</span>
+                    <h3>교토, 벚꽃의 기억</h3>
+                    <p>고즈넉한 교토의 골목길. 흩날리는 벚꽃 아래서 기록한 사진들은 소중한 자산이 되었습니다.</p>
+                </div>
+            </div>
+            <div class="travel-card">
+                <div class="travel-img"><img src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&q=80&w=800" alt="이탈리아 베네치아"></div>
+                <div class="travel-info">
+                    <span class="travel-date">WINTER 2022</span>
+                    <h3>이탈리아, 예술의 도시</h3>
+                    <p>역사 깊은 도시들의 미학을 감상하며 디자인 교육에 대한 영감을 얻었습니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-brand"><h2>LUPINA</h2><p>© 2024 Lupina.</p></div>
+        <div style="text-align: right;">
+            <p>Email: <a href="mailto:lupina_it@joymail.com" class="contact-link">lupina_it@joymail.com</a></p>
+        </div>
+    </footer>
+</body>
+</html>
